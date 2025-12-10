@@ -8,7 +8,7 @@ export default function ChefProfilePage({ params }: { params: { id: string } }) 
   const chef = {
     id: params.id,
     name: "Elena Martínez",
-    image: "/professional-female-chef.png",
+    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/attachments/gen-images/public/professional-female-chef-5jl5yuz6r3PdmpGw6xBPxMKe5Xg3Fn.png",
     specialty: "Cocina Mediterránea",
     rating: 5.0,
     reviews: 247,

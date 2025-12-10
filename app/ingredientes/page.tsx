@@ -23,7 +23,7 @@ export default function IngredientsPage() {
       id: 3,
       name: "Aceite de Oliva Extra Virgen",
       type: "Grasa",
-      image: "/placeholder.svg?key=xbmme",
+      image: "/premium-olive-oil-bottles.jpg",
       description: "Primera presión en frío",
       color: "bg-yellow-100 text-yellow-700 border-yellow-300",
     },

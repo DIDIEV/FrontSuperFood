@@ -9,7 +9,7 @@ export default function ChefsPage() {
       id: 1,
       name: "Elena Martínez",
       specialty: "Cocina Mediterránea",
-      image: "/professional-female-chef.png",
+      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/attachments/gen-images/public/professional-female-chef-5jl5yuz6r3PdmpGw6xBPxMKe5Xg3Fn.png",
       rating: 5.0,
       reviews: 247,
       experience: "15 años",
